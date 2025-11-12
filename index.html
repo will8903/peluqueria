@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <title>Salón-Spa YOSELIN</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Salón-Spa YOSELIN — Peluquería y spa profesional. Cortes, color, barbería y tratamientos. Reserva online." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <img src="imagenes/logo.png" alt="Logo" class="brand-logo" />
+        <span class="brand-name">Salón-Spa YOSELIN</span>
+      </a>
+
+      <button id="navToggle" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav id="mainNav" class="nav">
+        <ul>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#precios">Precios</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a href="#reserva" class="btn btn-primary header-btn">Reservar</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1>Bienvenido a <span>Salón-Spa YOSELIN</span></h1>
+      <p>Expertos en cortes, color y estilo. Vive la experiencia de un servicio profesional.</p>
+      <div class="hero-actions">
+        <a href="#reserva" class="btn btn-primary">Reservar ahora</a>
+        <a href="#galeria" class="btn btn-ghost">Ver galería</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="section servicios">
+    <div class="container">
+      <h2>Servicios</h2>
+      <p class="lead">Todo lo que necesitas para lucir increíble.</p>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="imagenes/corte.jpeg" alt="Corte de cabello" />
+          <h3>Corte y estilo</h3>
+          <p>Cortes modernos, asesoría de imagen y lavado profesional.</p>
+        </article>
+
+        <article class="card">
+          <img src="imagenes/color (2).jpeg" alt="Color" />
+          <h3>Color y mechas</h3>
+          <p>Técnicas actuales: balayage, highlights y cobertura total.</p>
+        </article>
+
+        <article class="card">
+          <img src="imagenes/barberia.jpeg" alt="Barbería" />
+          <h3>Barbería</h3>
+          <p>Afeitado clásico, recorte de barba y arreglo de líneas.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería -->
+  <section id="galeria" class="section galeria">
+    <div class="container">
+      <h2>Galería</h2>
+      <div class="carousel" id="carousel">
+        <button class="carousel-btn prev">&lt;</button>
+        <div class="carousel-track">
+          <div class="slide"><img src="imagenes/imagen.jpeg" alt="Estilo 1" /></div>
+          <div class="slide"><img src="imagenes/imagen1.jpeg" alt="Estilo 2" /></div>
+          <div class="slide"><img src="imagenes/imagen2.jpeg" alt="Estilo 3" /></div>
+          <div class="slide"><img src="imagenes/imagen3.jpeg" alt="Estilo 4" /></div>
+          <div class="slide"><img src="imagenes/imagen4.jpeg" alt="Estilo 5" /></div>
+          <div class="slide"><img src="imagenes/imagen5.jpeg" alt="Estilo 6" /></div>
+        </div>
+        <button class="carousel-btn next">&gt;</button>
+      </div>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </div>
+  </section>
+
+  <!-- Precios -->
+  <section id="precios" class="section precios">
+    <div class="container">
+      <h2>Precios</h2>
+      <div class="grid grid-3">
+        <div class="price-card">
+          <h3>Corte</h3>
+          <p class="price">S/ 45</p>
+          <ul>
+            <li>Corte clásico</li>
+            <li>Lavado y peinado</li>
+          </ul>
+          <a href="#reserva" class="btn btn-secondary">Reservar</a>
+        </div>
+
+        <div class="price-card featured">
+          <h3>Color</h3>
+          <p class="price">S/ 120</p>
+          <ul>
+            <li>Balayage o mechas</li>
+            <li>Tratamiento incluido</li>
+          </ul>
+          <a href="#reserva" class="btn btn-primary">Reservar</a>
+        </div>
+
+        <div class="price-card">
+          <h3>Barbería</h3>
+          <p class="price">S/ 60</p>
+          <ul>
+            <li>Corte + arreglo de barba</li>
+          </ul>
+          <a href="#reserva" class="btn btn-secondary">Reservar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Equipo -->
+  <section id="equipo" class="section equipo">
+    <div class="container">
+      <h2>Nuestro equipo</h2>
+      <p class="lead">Profesionales certificados y con experiencia.</p>
+
+      <div class="grid grid-3">
+        <div class="team-card">
+          <img src="imagenes/yoselin.jpeg" alt="Stylist" />
+          <h4>Yoselin Flores</h4>
+          <p>Especialista en color</p>
+        </div>
+        <div class="team-card">
+          <img src="imagenes/yoselin1.jpeg" alt="Stylist 1" />
+          <h4>Yoselin Flores</h4>
+          <p>Barbero senior</p>
+        </div>
+        <div class="team-card">
+          <img src="imagenes/yoselin.jpeg" alt="Stylist 3" />
+          <h4>Yoselin Flores</h4>
+          <p>Estilista y corte femenino</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reserva / Contacto -->
+  <section id="reserva" class="section reserva">
+
+    <div class="container">
+      <h2>Reserva tu cita</h2>
+      <div class="grid grid-2">
+        <form id="bookingForm" class="form" novalidate>
+          <div class="form-row">
+            <label for="name">Nombre</label>
+            <input id="name" name="name" type="text" required minlength="2" />
+          </div>
+
+          <div class="form-row">
+            <label for="phone">Teléfono</label>
+            <input id="phone" name="phone" type="tel" required pattern="[\d\s()+-]{6,}" />
+          </div>
+
+          <div class="form-row">
+            <label for="service">Servicio</label>
+            <select id="service" name="service" required>
+              <option value="">Elige...</option>
+              <option>Corte y estilo</option>
+              <option>Color</option>
+              <option>Barbería</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="date">Fecha</label>
+            <input id="date" name="date" type="date" required />
+          </div>
+
+          <div class="form-row">
+            <label for="time">Hora</label>
+            <input id="time" name="time" type="time" required />
+          </div>
+
+          <div class="form-row">
+            <button type="submit" class="btn btn-primary">Confirmar cita</button>
+          </div>
+
+          <p id="formMsg" class="form-msg" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-card" id="contacto">
+          <h3>Contacto</h3>
+          <p><strong>Dirección:</strong> Av. Principal, Keyko Sofía</p>
+          <p><strong>Teléfono:</strong> +51 999 999 999</p>
+          <p><strong>Email:</strong> contacto@salonspayoselin.pe</p>
+
+          <h4>Horarios</h4>
+          <ul>
+            <li>Lun - Vie: 09:00 - 20:00</li>
+            <li>Sáb: 09:00 - 18:00</li>
+            <li>Dom: Cerrado</li>
+          </ul>
+
+          <div class="map-placeholder" aria-hidden="true">[Aquí podría ir un mapa interactivo]</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Salón-Spa YOSELIN. Todos los derechos reservados.</p>
+      <div class="socials">
+        <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
